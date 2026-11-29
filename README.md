@@ -50,7 +50,7 @@ I’m doing an MSc in computer systems at EPFL, in Lausanne, and I’m looking f
     <td valign="top"><b>Wii</b> · private · Next.js, three.js, Web Audio<br><br>A portfolio you play. A Wii-style menu on a TV floating in a quiet 3D room, where every channel is a piece of my work and twelve are original mini-games: bowling, archery, fishing for Lake Geneva’s perch. My Mii walks around, cheers your strikes, sulks at your gutter balls and falls asleep after 40 seconds of quiet. Every sound is synthesised; there isn’t a single audio file.</td>
   </tr>
   <tr>
-    <td colspan="2"><img src="assets/wii-menu.webp" width="100%" alt="The Wii-style menu on a floating screen, with the Mii and the console in the 3D room around it."></td>
+    <td colspan="2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wii-menu-dark.gif"><img src="assets/wii-menu-light.gif" width="100%" alt="A pointer picks Strike Lane from a grid of channels. On the lane, the ball hooks into the gutter and all ten pins stay up. Gutter ball: my Mii takes it personally, and the figure beside the lane hangs its head."></picture></td>
   </tr>
   <tr>
     <td width="42%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/callout-dark.gif"><img src="assets/callout-light.gif" width="100%" alt="A wireframe cube turns with a red comment pinned to one corner. An agent's cursor follows it and asks: this corner again?"></picture></td>
